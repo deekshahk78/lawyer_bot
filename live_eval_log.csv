@@ -1,0 +1,9 @@
+question,answer,grounding_precision,qa_relevance,conciseness,unsupported_facts,citation_hit_rate,llm_faithfulness,retrieved_topk_ids,used_ctx_ids
+What changes can I make without permission?,"According to [pPDF_23_0], some modifications that can be made without permission include:
+
+* Installation of picture hooks or screws for wall mounts, shelves or brackets on surfaces other than exposed brick or concrete walls;
+* Installation of wall anchoring devices on surfaces other than exposed brick or concrete walls to secure items of furniture;
+* Installation of LED light globes which do not require new light fittings;
+* Installation of a water efficient shower head if the original shower head is retained;
+* Installation of blind or cord anchors; and
+* Installation of security lights, alarm systems or security cameras that do not impact on the privacy of neighbours, can be easily removed from the rented premises, and are not hardwired to the rented premises.",0.0,0.49563270807266235,1.0,1,0.0,0.0,PDF_23_0;PDF_116_0;PDF_69_0;PDF_86_0;PDF_1_0;PDF_25_0;PDF_140_0;PDF_82_0,PDF_23_0;PDF_116_0;PDF_69_0;PDF_86_0
